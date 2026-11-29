@@ -1,8 +1,8 @@
 {
   "username": "boyan01",
-  "generatedAt": "2026-11-28T05:38:50.205Z",
-  "start": "2026-08-31",
-  "end": "2026-11-28",
+  "generatedAt": "2026-11-29T04:45:06.116Z",
+  "start": "2026-09-01",
+  "end": "2026-11-29",
   "source": "GitHub public commit search",
   "commits": [
     {
@@ -7300,22 +7300,6 @@
       "day": "2026-09-01",
       "title": "desktop_drop: prepare 0.8.4 release",
       "url": "https://github.com/MixinNetwork/flutter-plugins/commit/eaf0859273eb944f6538114864867974024435e1"
-    },
-    {
-      "sha": "1c857823e9ce029ea9b7b62e055335cdc39d94ae",
-      "repo": "MixinNetwork/flutter-plugins",
-      "date": "2026-08-31T01:51:19.000Z",
-      "day": "2026-08-31",
-      "title": "chore(release): prepare desktop_drop 0.8.3",
-      "url": "https://github.com/MixinNetwork/flutter-plugins/commit/1c857823e9ce029ea9b7b62e055335cdc39d94ae"
-    },
-    {
-      "sha": "c9b4fab5b1a2ece9a70090d5f9af703c46ce6e6e",
-      "repo": "juho05/desktop_drop",
-      "date": "2026-08-31T01:51:19.000Z",
-      "day": "2026-08-31",
-      "title": "chore(release): prepare desktop_drop 0.8.3",
-      "url": "https://github.com/juho05/desktop_drop/commit/c9b4fab5b1a2ece9a70090d5f9af703c46ce6e6e"
     }
   ]
 }
