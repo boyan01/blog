@@ -1,10 +1,18 @@
 {
   "username": "boyan01",
-  "generatedAt": "2026-11-29T04:45:06.116Z",
-  "start": "2026-09-01",
-  "end": "2026-11-29",
+  "generatedAt": "2026-11-30T05:19:42.903Z",
+  "start": "2026-09-02",
+  "end": "2026-11-30",
   "source": "GitHub public commit search",
   "commits": [
+    {
+      "sha": "712e06a51f76ea4aa53318a93d9a2eb950e0b124",
+      "repo": "MixinNetwork/flutter-app",
+      "date": "2026-11-30T04:57:50.000Z",
+      "day": "2026-11-30",
+      "title": "refactor: migrate Windows system tray from system_tray to nativeapi (#2156)",
+      "url": "https://github.com/MixinNetwork/flutter-app/commit/712e06a51f76ea4aa53318a93d9a2eb950e0b124"
+    },
     {
       "sha": "beeaf84046f38bd5f5c18fe88d6dda96e353b342",
       "repo": "MixinNetwork/flutter-app",
@@ -2324,6 +2332,14 @@
       "day": "2026-10-31",
       "title": "Sync UxPlay to upstream 534e2cc",
       "url": "https://github.com/boyan01/flutter-airplay/commit/8faa242ffd614e0f97ecfd44063f7d96a6d83b50"
+    },
+    {
+      "sha": "dc5ce103fbd993e410f2f06bd525c3a039a3e841",
+      "repo": "Deluxeg4/UxPlaySuperFast",
+      "date": "2026-10-30T16:04:09.000Z",
+      "day": "2026-10-31",
+      "title": "raop_ntp: set client_time_received when the first offset is published",
+      "url": "https://github.com/Deluxeg4/UxPlaySuperFast/commit/dc5ce103fbd993e410f2f06bd525c3a039a3e841"
     },
     {
       "sha": "db520b4eb9d606710c24cec7d95dcead33e9afbf",
@@ -7284,22 +7300,6 @@
       "day": "2026-09-07",
       "title": "Add read-only HTTP MCP sidecar with global message search",
       "url": "https://github.com/YeungKC/mixin-desktop-1/commit/f94046b2b40d6b6a2122588c2b0b5ce58188a6f6"
-    },
-    {
-      "sha": "38dfe33c85da6a5b155e2fe39d9c29f9a432bf06",
-      "repo": "MixinNetwork/flutter-plugins",
-      "date": "2026-09-01T13:42:55.000Z",
-      "day": "2026-09-01",
-      "title": "Clarify package release workflow",
-      "url": "https://github.com/MixinNetwork/flutter-plugins/commit/38dfe33c85da6a5b155e2fe39d9c29f9a432bf06"
-    },
-    {
-      "sha": "eaf0859273eb944f6538114864867974024435e1",
-      "repo": "MixinNetwork/flutter-plugins",
-      "date": "2026-09-01T13:35:02.000Z",
-      "day": "2026-09-01",
-      "title": "desktop_drop: prepare 0.8.4 release",
-      "url": "https://github.com/MixinNetwork/flutter-plugins/commit/eaf0859273eb944f6538114864867974024435e1"
     }
   ]
 }
